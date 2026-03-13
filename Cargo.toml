@@ -1,0 +1,13 @@
+[package]
+name = "dnsrobot"
+version = "0.1.0"
+edition = "2021"
+authors = ["DNS Robot <hello@dnsrobot.net>"]
+description = "Official Rust client for DNS Robot (dnsrobot.net) — DNS lookups, WHOIS, SSL checks, SPF/DKIM/DMARC validation, and more"
+license = "MIT"
+homepage = "https://dnsrobot.net"
+repository = "https://github.com/dnsrobot/dnsrobot-rust"
+documentation = "https://docs.rs/dnsrobot"
+readme = "README.md"
+keywords = ["dns", "whois", "ssl", "network", "lookup"]
+categories = ["network-programming", "web-programming"]
